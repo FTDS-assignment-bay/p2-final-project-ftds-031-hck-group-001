@@ -1,31 +1,4 @@
-# P2FINAL_PROJECT
-## Repository Outline
-```
-P2FINAL_PROJECT
-│
-├── /assets                         # Project's logo
-│                     
-├── /deploy/deploy_model                   # Packages for deployment
-│          ├── best.pt                     # Fine-tune model
-│          └── deploy_config.json          # Best model configuration
-│
-├── /inf_images                     # Create this folder to input images before running inference
-│
-├── /raw_data                       # Raw dataset from kaggle
-│
-├── /sample_data                    # Sample dataset (7000 images) for training
-│
-│
-├── abulearn_project_inference.ipynb             # Inference notebook
-├── abulearn_project.ipynb                       # Main notebook
-├── engagement_level.yaml                        # YOLO dataset config (paths & class names)
-├── README.md                                    # Documentation
-└── yolov8n.pt                                   # YOLO baseline model
-<<<<<<< HEAD
-=======
-```
->>>>>>> a0a675d (modelneww)
----
+
 
 ## Initiative
 
@@ -98,3 +71,4 @@ Jakarta: STMT Trisakti.
 =======
 ---
 >>>>>>> a0a675d (modelneww)
+
