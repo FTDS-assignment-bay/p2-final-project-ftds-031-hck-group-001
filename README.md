@@ -1,3 +1,10 @@
+<h1 align="center">Supervised Regression Machine Learning & Computer Vision Project</h1>
+
+<p align="center">
+  <a href="https://huggingface.co/spaces/VagueV12/TransTrust">
+    <img alt="Deploy on Hugging Face" src="https://img.shields.io/badge/Deploy-HuggingFace-blue?logo=huggingface">
+  </a>
+</p>
 
 
 ## Initiative
@@ -66,6 +73,7 @@ https://ejurnalmalahayati.ac.id/index.php/teknologi/article/download/16581/pdf
 Sidjabat, S. (2015). Revitalisasi Angkutan Umum untuk Mengurangi Kemacetan Jakarta.
 Jurnal Manajemen Bisnis Transportasi dan Logistik, 1(2), 309–330.
 Jakarta: STMT Trisakti.
+
 
 
 
