@@ -1,4 +1,7 @@
-<h1 align="center">Supervised Regression Machine Learning & Computer Vision Project</h1>
+<h1 align="center">TransTrust:
+Predicts trip delays,
+Monitors traffic congestion
+</h1>
 
 <p align="center">
   <a href="https://huggingface.co/spaces/VagueV12/TransTrust">
@@ -73,6 +76,7 @@ https://ejurnalmalahayati.ac.id/index.php/teknologi/article/download/16581/pdf
 Sidjabat, S. (2015). Revitalisasi Angkutan Umum untuk Mengurangi Kemacetan Jakarta.
 Jurnal Manajemen Bisnis Transportasi dan Logistik, 1(2), 309–330.
 Jakarta: STMT Trisakti.
+
 
 
 
